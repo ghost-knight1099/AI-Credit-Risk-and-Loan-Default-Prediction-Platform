@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# =====================
+# Project: AI Credit Risk and Loan Default Prediction Platform
+# =====================
+
+# Data (never commit)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.pkl
+
+# ML artifacts
+models/
+logs/
+
+# AWS / Env
+.env
+*.pem
