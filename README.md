@@ -10,15 +10,25 @@ The data comes from 2005. Use fictional inputs only and keep this demo out of le
 
 ## Dashboard
 
-- **Taiwan credit cards** — The API uses six months of balances and repayment history to estimate
-  default risk. The dashboard shows the risk band and each leading factor's contribution.
-- **West Bengal microfinance** — Compare regular and grace-period schedules for the same principal.
-  For ₹4,000 the [saved estimates](dashboard/west_bengal.json) are 2.21% and 6.95% respectively
-  (+4.74 percentage points) for a loan remaining unpaid eight weeks after its due date.
-  Missing schedule comparisons appear as unavailable. These historical estimates cannot establish
-  what changing the schedule would do for an individual borrower.
-- **Other Indian products** — Vehicle financing ratios, card utilisation and personal or business
-  loan instalments are calculators only.
+### Taiwan credit cards
+
+Select **Load sample applicant**, then **Estimate default probability**. For this fictional
+account, the model estimates a 19.92% chance of default next month. The table on the right
+shows which inputs moved the raw score up or down before calibration.
+
+![Sample assessment showing a 19.92% default estimate, medium risk band and feature contributions](docs/images/assessment.png)
+
+### West Bengal microfinance
+
+For a ₹4,000 loan, the [estimated probability](dashboard/west_bengal.json) of an unpaid balance
+eight weeks after the due date rises from 2.21% on the regular schedule to 6.95% with a
+two-month grace period. This comparison describes the historical cohort. It cannot establish
+what changing the schedule would do for an individual borrower.
+
+![Regular and grace-period schedules for a ₹4,000 loan differ by 4.74 percentage points](docs/images/microfinance.png)
+
+The dashboard marks unsupported schedule comparisons as unavailable. The other Indian product
+views calculate vehicle financing ratios, card utilisation or loan instalments only.
 
 ## Architecture
 
@@ -43,6 +53,10 @@ flowchart LR
 | `data/`, `artifacts/` | Local datasets and fitted models excluded from Git |
 
 ## Taiwan card evaluation
+
+Open **Held-out performance** to compare both models on the same 6,000 accounts.
+
+![Held-out performance tab comparing logistic regression and random forest metrics](docs/images/performance.png)
 
 | Held-out metric | Logistic baseline | Selected random forest |
 | --- | ---: | ---: |
