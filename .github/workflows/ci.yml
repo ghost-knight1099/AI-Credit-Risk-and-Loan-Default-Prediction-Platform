@@ -1,0 +1,30 @@
+name: Local checks
+on: [push, pull_request]
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_DB: credit_risk_test
+          POSTGRES_USER: test_runner
+          POSTGRES_HOST_AUTH_METHOD: trust
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -U test_runner -d credit_risk_test"
+          --health-interval 3s
+          --health-timeout 3s
+          --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pip install --no-deps -e .
+      - run: ruff check .
+      - run: pytest -q
+        env:
+          TEST_POSTGRES_URL: postgresql+psycopg://test_runner@127.0.0.1:${{ job.services.postgres.ports[5432] }}/credit_risk_test

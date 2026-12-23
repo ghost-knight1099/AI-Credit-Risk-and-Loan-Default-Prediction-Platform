@@ -1,0 +1,75 @@
+{
+  "source": "https://doi.org/10.3886/E112672V1",
+  "attribution": "Field, Pande, Papp and Rigol (2013). Copyright American Economic Association. CC BY 4.0.",
+  "sha256": "288cbb09fbdaf8d6e27c3923bbfd2110b06ab2b442f091bca82f8cc823851b78",
+  "target": "Late_Days_364: unpaid eight weeks after the contractual due date",
+  "train_rows": 630,
+  "test_rows": 215,
+  "test_groups": 43,
+  "test_defaults": 27,
+  "roc_auc": 0.7260638297872342,
+  "brier": 0.10658399015665054,
+  "baseline_brier": 0.11240949481725693,
+  "scenarios": [
+    {
+      "sec_loanamount": 4000,
+      "sec_treat": 0.0,
+      "probability": 0.02209397405385971
+    },
+    {
+      "sec_loanamount": 4000,
+      "sec_treat": 1.0,
+      "probability": 0.06950007379055023
+    },
+    {
+      "sec_loanamount": 5000,
+      "sec_treat": 0.0,
+      "probability": 0.02524363249540329
+    },
+    {
+      "sec_loanamount": 5000,
+      "sec_treat": 1.0,
+      "probability": 0.07886280119419098
+    },
+    {
+      "sec_loanamount": 6000,
+      "sec_treat": 0.0,
+      "probability": 0.028829051181674004
+    },
+    {
+      "sec_loanamount": 6000,
+      "sec_treat": 1.0,
+      "probability": 0.08936569839715958
+    },
+    {
+      "sec_loanamount": 7000,
+      "sec_treat": 0.0,
+      "probability": 0.032906536012887955
+    },
+    {
+      "sec_loanamount": 8000,
+      "sec_treat": 0.0,
+      "probability": 0.03753842040896416
+    },
+    {
+      "sec_loanamount": 8000,
+      "sec_treat": 1.0,
+      "probability": 0.11421266943216324
+    },
+    {
+      "sec_loanamount": 9000,
+      "sec_treat": 1.0,
+      "probability": 0.1287653148174286
+    },
+    {
+      "sec_loanamount": 10000,
+      "sec_treat": 0.0,
+      "probability": 0.04874686151742935
+    },
+    {
+      "sec_loanamount": 10000,
+      "sec_treat": 1.0,
+      "probability": 0.14486896991729736
+    }
+  ]
+}

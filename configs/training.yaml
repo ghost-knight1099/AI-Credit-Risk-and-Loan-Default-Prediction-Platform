@@ -1,0 +1,8 @@
+seed: 42
+archive: data/raw/uci-350.zip
+output: artifacts/local
+report: reports
+forest_trees: 100
+forest_max_depth: 9
+threshold: 0.25
+forest_jobs: 1

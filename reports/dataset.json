@@ -1,0 +1,169 @@
+{
+  "rows": 30000,
+  "default_count": 6636,
+  "prevalence": 0.2212,
+  "duplicates_excluding_id": 35,
+  "duplicate_feature_rows": 817,
+  "missing_cells": 0,
+  "feature_ranges": {
+    "credit_limit": {
+      "min": 10000,
+      "max": 1000000
+    },
+    "repayment_status_1": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_1": {
+      "min": -165580,
+      "max": 964511
+    },
+    "payment_amount_1": {
+      "min": 0,
+      "max": 873552
+    },
+    "repayment_status_2": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_2": {
+      "min": -69777,
+      "max": 983931
+    },
+    "payment_amount_2": {
+      "min": 0,
+      "max": 1684259
+    },
+    "repayment_status_3": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_3": {
+      "min": -157264,
+      "max": 1664089
+    },
+    "payment_amount_3": {
+      "min": 0,
+      "max": 896040
+    },
+    "repayment_status_4": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_4": {
+      "min": -170000,
+      "max": 891586
+    },
+    "payment_amount_4": {
+      "min": 0,
+      "max": 621000
+    },
+    "repayment_status_5": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_5": {
+      "min": -81334,
+      "max": 927171
+    },
+    "payment_amount_5": {
+      "min": 0,
+      "max": 426529
+    },
+    "repayment_status_6": {
+      "min": -2,
+      "max": 8
+    },
+    "bill_amount_6": {
+      "min": -339603,
+      "max": 961664
+    },
+    "payment_amount_6": {
+      "min": 0,
+      "max": 528666
+    }
+  },
+  "repayment_code_counts": {
+    "repayment_status_1": {
+      "-2": 2759,
+      "-1": 5686,
+      "0": 14737,
+      "1": 3688,
+      "2": 2667,
+      "3": 322,
+      "4": 76,
+      "5": 26,
+      "6": 11,
+      "7": 9,
+      "8": 19
+    },
+    "repayment_status_2": {
+      "-2": 3782,
+      "-1": 6050,
+      "0": 15730,
+      "1": 28,
+      "2": 3927,
+      "3": 326,
+      "4": 99,
+      "5": 25,
+      "6": 12,
+      "7": 20,
+      "8": 1
+    },
+    "repayment_status_3": {
+      "-2": 4085,
+      "-1": 5938,
+      "0": 15764,
+      "1": 4,
+      "2": 3819,
+      "3": 240,
+      "4": 76,
+      "5": 21,
+      "6": 23,
+      "7": 27,
+      "8": 3
+    },
+    "repayment_status_4": {
+      "-2": 4348,
+      "-1": 5687,
+      "0": 16455,
+      "1": 2,
+      "2": 3159,
+      "3": 180,
+      "4": 69,
+      "5": 35,
+      "6": 5,
+      "7": 58,
+      "8": 2
+    },
+    "repayment_status_5": {
+      "-2": 4546,
+      "-1": 5539,
+      "0": 16947,
+      "2": 2626,
+      "3": 178,
+      "4": 84,
+      "5": 17,
+      "6": 4,
+      "7": 58,
+      "8": 1
+    },
+    "repayment_status_6": {
+      "-2": 4895,
+      "-1": 5740,
+      "0": 16286,
+      "2": 2766,
+      "3": 184,
+      "4": 49,
+      "5": 13,
+      "6": 19,
+      "7": 46,
+      "8": 2
+    }
+  },
+  "url": "https://archive.ics.uci.edu/static/public/350/default+of+credit+card+clients.zip",
+  "sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+  "license": "CC BY 4.0",
+  "dataset_id": 350,
+  "doi": "10.24432/C55S3H"
+}

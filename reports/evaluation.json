@@ -1,0 +1,282 @@
+{
+  "format": 1,
+  "model_version": "local-v1-ed542ce7db76",
+  "features": [
+    "credit_limit",
+    "repayment_status_1",
+    "bill_amount_1",
+    "payment_amount_1",
+    "repayment_status_2",
+    "bill_amount_2",
+    "payment_amount_2",
+    "repayment_status_3",
+    "bill_amount_3",
+    "payment_amount_3",
+    "repayment_status_4",
+    "bill_amount_4",
+    "payment_amount_4",
+    "repayment_status_5",
+    "bill_amount_5",
+    "payment_amount_5",
+    "repayment_status_6",
+    "bill_amount_6",
+    "payment_amount_6"
+  ],
+  "prediction_horizon": "next month",
+  "dataset_kind": "uci-350",
+  "dataset_sha256": "56c885f84457f6680f8438f02bfcdac9579323d8a94465ee5f26e32baa727602",
+  "scikit_learn": "1.10.0",
+  "config": {
+    "seed": 42,
+    "archive": "data/raw/uci-350.zip",
+    "output": "artifacts/local",
+    "report": "reports",
+    "forest_trees": 100,
+    "forest_max_depth": 9,
+    "threshold": 0.25,
+    "forest_jobs": 1
+  },
+  "selected_model": "forest",
+  "evaluation": {
+    "logistic": {
+      "validation_brier": {
+        "raw": 0.14135194659143846,
+        "sigmoid": 0.1411288836629388
+      },
+      "probability_variant": "sigmoid",
+      "test": {
+        "prevalence": 0.22116666666666668,
+        "roc_auc": 0.7718723104444378,
+        "pr_auc_average_precision": 0.5526527505337439,
+        "brier": 0.13560341859972316,
+        "log_loss": 0.43544009669696976,
+        "precision": 0.5220535068691251,
+        "recall": 0.5440844009042954,
+        "f1": 0.5328413284132841,
+        "confusion_matrix": [
+          [
+            4012,
+            661
+          ],
+          [
+            605,
+            722
+          ]
+        ]
+      }
+    },
+    "forest": {
+      "validation_brier": {
+        "raw": 0.1384914361896073,
+        "sigmoid": 0.1382394306793451
+      },
+      "probability_variant": "sigmoid",
+      "test": {
+        "prevalence": 0.22116666666666668,
+        "roc_auc": 0.7785620419440449,
+        "pr_auc_average_precision": 0.5631873934175982,
+        "brier": 0.13392189692458412,
+        "log_loss": 0.42851003201567445,
+        "precision": 0.5144927536231884,
+        "recall": 0.5885455915599096,
+        "f1": 0.5490333919156415,
+        "confusion_matrix": [
+          [
+            3936,
+            737
+          ],
+          [
+            546,
+            781
+          ]
+        ]
+      }
+    }
+  },
+  "split_rows": [
+    18000,
+    6000,
+    6000
+  ],
+  "subgroups": {
+    "SEX": {
+      "1": {
+        "n": 2372,
+        "positives": 572,
+        "negatives": 1800,
+        "recall": 0.5769230769230769,
+        "false_positive_rate": 0.17444444444444446,
+        "mean_pd": 0.23054256954828503,
+        "prevalence": 0.2411467116357504
+      },
+      "2": {
+        "n": 3628,
+        "positives": 755,
+        "negatives": 2873,
+        "recall": 0.5973509933774834,
+        "false_positive_rate": 0.14723285764009747,
+        "mean_pd": 0.22100386973516672,
+        "prevalence": 0.20810363836824697
+      }
+    },
+    "EDUCATION": {
+      "0": {
+        "n": 1,
+        "positives": 0,
+        "negatives": 1,
+        "recall": null,
+        "false_positive_rate": null,
+        "mean_pd": null,
+        "prevalence": null
+      },
+      "1": {
+        "n": 2141,
+        "positives": 412,
+        "negatives": 1729,
+        "recall": 0.5752427184466019,
+        "false_positive_rate": 0.1231925968768074,
+        "mean_pd": 0.19912168083156762,
+        "prevalence": 0.19243344231667445
+      },
+      "2": {
+        "n": 2775,
+        "positives": 646,
+        "negatives": 2129,
+        "recall": 0.5913312693498453,
+        "false_positive_rate": 0.171911695631752,
+        "mean_pd": 0.23477473478994115,
+        "prevalence": 0.2327927927927928
+      },
+      "3": {
+        "n": 989,
+        "positives": 262,
+        "negatives": 727,
+        "recall": 0.6106870229007634,
+        "false_positive_rate": 0.20082530949105915,
+        "mean_pd": 0.2566175518822872,
+        "prevalence": 0.2649140546006067
+      },
+      "4": {
+        "n": 28,
+        "positives": 1,
+        "negatives": 27,
+        "recall": null,
+        "false_positive_rate": 0.07407407407407407,
+        "mean_pd": null,
+        "prevalence": null
+      },
+      "5": {
+        "n": 54,
+        "positives": 4,
+        "negatives": 50,
+        "recall": null,
+        "false_positive_rate": 0.16,
+        "mean_pd": 0.17984029804514623,
+        "prevalence": 0.07407407407407407
+      },
+      "6": {
+        "n": 12,
+        "positives": 2,
+        "negatives": 10,
+        "recall": null,
+        "false_positive_rate": null,
+        "mean_pd": null,
+        "prevalence": null
+      }
+    },
+    "MARRIAGE": {
+      "0": {
+        "n": 8,
+        "positives": 0,
+        "negatives": 8,
+        "recall": null,
+        "false_positive_rate": null,
+        "mean_pd": null,
+        "prevalence": null
+      },
+      "1": {
+        "n": 2731,
+        "positives": 652,
+        "negatives": 2079,
+        "recall": 0.5674846625766872,
+        "false_positive_rate": 0.15921115921115922,
+        "mean_pd": 0.22633265229559804,
+        "prevalence": 0.23874038813621384
+      },
+      "2": {
+        "n": 3196,
+        "positives": 661,
+        "negatives": 2535,
+        "recall": 0.6096822995461422,
+        "false_positive_rate": 0.15581854043392504,
+        "mean_pd": 0.22322168798131936,
+        "prevalence": 0.20682102628285357
+      },
+      "3": {
+        "n": 65,
+        "positives": 14,
+        "negatives": 51,
+        "recall": null,
+        "false_positive_rate": 0.17647058823529413,
+        "mean_pd": 0.22979156961875144,
+        "prevalence": 0.2153846153846154
+      }
+    },
+    "AGE": {
+      "20": {
+        "n": 1926,
+        "positives": 421,
+        "negatives": 1505,
+        "recall": 0.6437054631828979,
+        "false_positive_rate": 0.17674418604651163,
+        "mean_pd": 0.24021021984685637,
+        "prevalence": 0.2185877466251298
+      },
+      "30": {
+        "n": 2206,
+        "positives": 439,
+        "negatives": 1767,
+        "recall": 0.55125284738041,
+        "false_positive_rate": 0.14261460101867574,
+        "mean_pd": 0.20594316079771582,
+        "prevalence": 0.19900271985494106
+      },
+      "40": {
+        "n": 1296,
+        "positives": 318,
+        "negatives": 978,
+        "recall": 0.5817610062893082,
+        "false_positive_rate": 0.15030674846625766,
+        "mean_pd": 0.22461443463934957,
+        "prevalence": 0.24537037037037038
+      },
+      "50": {
+        "n": 490,
+        "positives": 128,
+        "negatives": 362,
+        "recall": 0.578125,
+        "false_positive_rate": 0.16022099447513813,
+        "mean_pd": 0.24822298023362524,
+        "prevalence": 0.2612244897959184
+      },
+      "60": {
+        "n": 73,
+        "positives": 19,
+        "negatives": 54,
+        "recall": null,
+        "false_positive_rate": 0.2222222222222222,
+        "mean_pd": 0.23540580258603483,
+        "prevalence": 0.2602739726027397
+      },
+      "70": {
+        "n": 9,
+        "positives": 2,
+        "negatives": 7,
+        "recall": null,
+        "false_positive_rate": null,
+        "mean_pd": null,
+        "prevalence": null
+      }
+    }
+  }
+}

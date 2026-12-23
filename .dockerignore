@@ -1,0 +1,13 @@
+**
+!requirements.txt
+!pyproject.toml
+!src/
+!src/**
+!alembic.ini
+!dashboard/
+!dashboard/**
+!examples/
+!examples/**
+!migrations/
+!migrations/**
+**/__pycache__

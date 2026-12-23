@@ -1,0 +1,21 @@
+{
+  "credit_limit": 100000,
+  "repayment_status_1": 1,
+  "bill_amount_1": 30000,
+  "payment_amount_1": 3000,
+  "repayment_status_2": 0,
+  "bill_amount_2": 28500,
+  "payment_amount_2": 3000,
+  "repayment_status_3": 0,
+  "bill_amount_3": 27000,
+  "payment_amount_3": 3000,
+  "repayment_status_4": 0,
+  "bill_amount_4": 25500,
+  "payment_amount_4": 3000,
+  "repayment_status_5": 0,
+  "bill_amount_5": 24000,
+  "payment_amount_5": 3000,
+  "repayment_status_6": 0,
+  "bill_amount_6": 22500,
+  "payment_amount_6": 3000
+}
